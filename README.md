@@ -42,6 +42,43 @@ AdresGezgini yazılım mühendisliği stajımda (Tem – Ağu 2026) ekip olarak 
 - 🧭 Uygulamanın **genel kurgusuna** katkı sağladım.
 - 🔗 Ekipte geliştirilen **sayfaların birbirine bağlanmasında** görev aldım.
 
+## 🖼️ Ekranlar
+
+<p align="center"><img src="docs/screenshots/karsilama.png" alt="Karşılama ekranı" width="80%" /></p>
+
+### 🤖 AI SEO Hizmetleri
+
+Site türünü tespit eder, başlık başlık analiz eder ve kopyalanmaya hazır çıktılar üretir.
+
+<p align="center"><img src="docs/screenshots/ai-hizmetler.png" alt="Tamamlanan AI SEO hizmetleri" width="80%" /></p>
+
+<table>
+  <tr><th width="50%">llms.txt üretimi</th><th width="50%">Organization şeması</th></tr>
+  <tr><td valign="top"><img src="docs/screenshots/ai-llms.png" alt="llms.txt üretimi" width="100%" /></td><td valign="top"><img src="docs/screenshots/ai-schema.png" alt="Organization şeması" width="100%" /></td></tr>
+</table>
+
+<table>
+  <tr><th width="50%">FAQ şeması</th><th width="50%">301 yönlendirme kuralları</th></tr>
+  <tr><td valign="top"><img src="docs/screenshots/ai-faq.png" alt="FAQ şeması" width="100%" /></td><td valign="top"><img src="docs/screenshots/ai-canonical.png" alt="301 yönlendirme kuralları" width="100%" /></td></tr>
+</table>
+
+<table>
+  <tr><th width="50%">Hizmetleri özelleştirme</th><th width="50%">Analiz geçmişi</th></tr>
+  <tr><td valign="top"><img src="docs/screenshots/ozellestir.png" alt="Hizmetleri özelleştirme" width="100%" /></td><td valign="top"><img src="docs/screenshots/gecmis.png" alt="Analiz geçmişi" width="100%" /></td></tr>
+</table>
+
+<p align="center"><b>Sürükle-bırak ile hizmet düzenleme</b></p>
+<p align="center"><img src="docs/screenshots/surukle-birak.png" alt="Sürükle-bırak ile hizmet düzenleme" width="90%" /></p>
+
+### 🛠️ Teknik SEO
+
+<p align="center"><img src="docs/screenshots/teknik.png" alt="Teknik SEO puanı ve bulgular" width="100%" /></p>
+
+<p align="center"><img src="docs/screenshots/teknik-bulgu.png" alt="Bulgu ayrıntısı ve H1 önerileri" width="100%" /></p>
+
+### ✍️ Metin SEO
+
+<p align="center"><img src="docs/screenshots/metin.png" alt="Okunabilirlik metrikleri ve meta önerileri" width="80%" /></p>
 ## ✨ Özellikler
 
 <table>
@@ -127,40 +164,4 @@ adresgezgini-aeo-tool/
 
 </details>
 
-## 🖼️ Ekranlar
 
-<p align="center"><img src="docs/screenshots/karsilama.png" alt="Karşılama ekranı" width="80%" /></p>
-
-### 🤖 AI SEO Hizmetleri
-
-Site türünü tespit eder, başlık başlık analiz eder ve kopyalanmaya hazır çıktılar üretir.
-
-<p align="center"><img src="docs/screenshots/ai-hizmetler.png" alt="Tamamlanan AI SEO hizmetleri" width="80%" /></p>
-
-<table>
-  <tr><th width="50%">llms.txt üretimi</th><th width="50%">Organization şeması</th></tr>
-  <tr><td valign="top"><img src="docs/screenshots/ai-llms.png" alt="llms.txt üretimi" width="100%" /></td><td valign="top"><img src="docs/screenshots/ai-schema.png" alt="Organization şeması" width="100%" /></td></tr>
-</table>
-
-<table>
-  <tr><th width="50%">FAQ şeması</th><th width="50%">301 yönlendirme kuralları</th></tr>
-  <tr><td valign="top"><img src="docs/screenshots/ai-faq.png" alt="FAQ şeması" width="100%" /></td><td valign="top"><img src="docs/screenshots/ai-canonical.png" alt="301 yönlendirme kuralları" width="100%" /></td></tr>
-</table>
-
-<table>
-  <tr><th width="50%">Hizmetleri özelleştirme</th><th width="50%">Analiz geçmişi</th></tr>
-  <tr><td valign="top"><img src="docs/screenshots/ozellestir.png" alt="Hizmetleri özelleştirme" width="100%" /></td><td valign="top"><img src="docs/screenshots/gecmis.png" alt="Analiz geçmişi" width="100%" /></td></tr>
-</table>
-
-<p align="center"><b>Sürükle-bırak ile hizmet düzenleme</b></p>
-<p align="center"><img src="docs/screenshots/surukle-birak.png" alt="Sürükle-bırak ile hizmet düzenleme" width="90%" /></p>
-
-### 🛠️ Teknik SEO
-
-<p align="center"><img src="docs/screenshots/teknik.png" alt="Teknik SEO puanı ve bulgular" width="100%" /></p>
-
-<p align="center"><img src="docs/screenshots/teknik-bulgu.png" alt="Bulgu ayrıntısı ve H1 önerileri" width="100%" /></p>
-
-### ✍️ Metin SEO
-
-<p align="center"><img src="docs/screenshots/metin.png" alt="Okunabilirlik metrikleri ve meta önerileri" width="80%" /></p>
