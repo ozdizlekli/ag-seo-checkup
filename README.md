@@ -90,7 +90,7 @@ flowchart LR
 
 ```bash
 git clone https://github.com/ozdizlekli/adresgezgini-aeo-tool.git
-cd adresgezgini-aeo-tool/frontend
+cd adresgezgini-aeo-tool
 
 cp .env.example .env
 cp src/textseo/.env.example src/textseo/.env   # anahtarlarınızı girin
@@ -105,13 +105,14 @@ php -S localhost:8000                          # yalnızca geliştirme için
 <summary><b>📁 Proje yapısı</b></summary>
 
 ```
-frontend/
+adresgezgini-aeo-tool/
 ├── index.php            # Ana panel
 ├── api/                 # Müşteri, geçmiş, sitemap ve teknik denetim uçları
 ├── ai_seo/              # AI SEO arayüzü
 ├── src/TechnicalSeo/    # Tarayıcı, denetleyiciler, puanlama motoru
 ├── src/textseo/         # Metin SEO modülü
-└── js/ · css/           # Arayüz
+├── js/ · css/           # Arayüz
+└── docs/                # README görselleri
 ```
 
 </details>
