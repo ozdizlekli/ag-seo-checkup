@@ -79,6 +79,7 @@ Site türünü tespit eder, başlık başlık analiz eder ve kopyalanmaya hazır
 ### ✍️ Metin SEO
 
 <p align="center"><img src="docs/screenshots/metin.png" alt="Okunabilirlik metrikleri ve meta önerileri" width="80%" /></p>
+
 ## ✨ Özellikler
 
 <table>
