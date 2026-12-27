@@ -137,8 +137,8 @@ flowchart LR
 **Gereksinimler:** PHP 8+ (`curl`, `dom`, `mbstring`, `pdo_mysql`), MySQL, Gemini ve PageSpeed API anahtarları.
 
 ```bash
-git clone https://github.com/ozdizlekli/adresgezgini-aeo-tool.git
-cd adresgezgini-aeo-tool
+git clone https://github.com/ozdizlekli/ag-seo-checkup.git
+cd ag-seo-checkup
 
 cp .env.example .env
 cp src/textseo/.env.example src/textseo/.env   # anahtarlarınızı girin
@@ -153,7 +153,7 @@ php -S localhost:8000                          # yalnızca geliştirme için
 <summary><b>📁 Proje yapısı</b></summary>
 
 ```
-adresgezgini-aeo-tool/
+ag-seo-checkup/
 ├── index.php            # Ana panel
 ├── api/                 # Müşteri, geçmiş, sitemap ve teknik denetim uçları
 ├── ai_seo/              # AI SEO arayüzü
